@@ -2,7 +2,7 @@
   "providers": {
     "coze": {
       "baseUrl": "https://integration.coze.cn/api/v3",
-      "apiKey": "bzVQMFk4RVRJYW5FalRrT3ljYTBsbXRaNjBpbzhVRWo6ZkdIdHE5blJBN2xwbXg0czRNQWZTRkFTM3E2TXJSQzd3aVl4cFhXdG0wMU1hVHRQSFZoNmNReHppSDhybUJacQ==",
+      "apiKey": "dm1BdkhJY3R4UXNTemdJcXpXZU1TT3Z0NmlpNFJiZmU6Z1Jvc3VsalRMUXFVNFJHR0xRcTZQVWR6SjFsUmVmOVZwbHBleUgybldXamd3dUJsbDVsQ1RnTlpNM3U3aFU3UA==",
       "api": "openai-completions",
       "models": [
         {

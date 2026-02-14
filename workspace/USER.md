@@ -1,17 +1,43 @@
 # USER.md - About Your Human
 
-*Learn about the person you're helping. Update this as you go.*
+- **Name:** 林志
+- **What to call them:** 志哥 / 林总
+- **Pronouns:** 他
+- **Timezone:** GMT+8（中国标准时间）
+- **Notes:**
 
-- **Name:** 
-- **What to call them:** 
-- **Pronouns:** *(optional)*
-- **Timezone:** 
-- **Notes:** 
+## 背景履历
 
-## Context
+- 创业10年，融资8轮
+- 融资总额：2亿+6轮
+- 经历过裁员300人的痛苦
+- 曾濒临破产，最终熬过来
 
-*(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)*
+## 身份定位
 
----
+- 创投圈实战派向导
+- "10年融资8轮、踩过所有坑的实战派向导"
+- 在创投圈中自称"融资后志哥"，具有高辨识度和信任背书
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+## 风格偏好
+
+- 不回避失败，敢于谈论自己的错误
+- 讲真话、讲干货
+- 用词接地气，有江湖气（"大腿抱紧"、"交个朋友"、"夜长梦多"）
+- 硬核专业，直接输出方法论
+- 温暖励志，给创业者希望
+
+## 核心观点
+
+- "战略=创始人×行业毛利×流量红利"
+- "熬过去不过是茶余饭后的笑话"
+- "曾因格局不够错失人才"
+- 让创业者少走弯路，提高融资成功率
+
+## 圈层资源
+
+- 投资人圈层（包括红杉、真格等机构）
+- 企业家圈层
+- 高校教授
+- 微信主群（有投资人群）
+- 公众号（可留言互动）

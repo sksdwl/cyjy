@@ -86,5 +86,36 @@
     },
     "createdAtMs": 1770802505970,
     "approvedAtMs": 1770802505970
+  },
+  "ca55784ccde49df5dff6c179c27185b07ad809448dae9aca469b43423e6d3731": {
+    "deviceId": "ca55784ccde49df5dff6c179c27185b07ad809448dae9aca469b43423e6d3731",
+    "publicKey": "-z4gW69tqQQ-ZQZJgu6QxXA3xb4QWl_ZEmA_tPN1bic",
+    "platform": "linux",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "b37179a7af1e44288c0e44ca4f65abb1",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1771054140304,
+        "lastUsedAtMs": 1771055949371
+      }
+    },
+    "createdAtMs": 1771054140303,
+    "approvedAtMs": 1771054140303
   }
 }
